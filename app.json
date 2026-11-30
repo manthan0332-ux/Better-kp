@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Better-kp",
+    "slug": "better-kp",
+    "scheme": "better-kp",
+    "plugins": ["expo-router", "expo-secure-store"],
+    "ios": { "bundleIdentifier": "com.betterkp.app" },
+    "android": { "package": "com.betterkp.app" },
+    "web": { "output": "single" }
+  }
+}
